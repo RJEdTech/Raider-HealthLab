@@ -1,0 +1,68 @@
+/* Raider Labs: In the News (data for news.html).
+   Newest week first. To add a week: put its stories at the TOP of the array.
+   Each story: id, week (YYYY-MM-DD, the Sunday it was added), date (event date),
+   title, summary, numbers[] (each with its source link and date), concept{title,html},
+   hook{prompt, parts[{label, answer, tol, unit, signHint?}], worked}, hides, evidence,
+   investigate, related[{href, label}].
+   Rules: every number has a source and date; label company-reported figures;
+   name agencies and programs, never parties; no em dashes. */
+window.RAIDER_NEWS = [
+ {
+  "id": "fda-giredestrant-early-breast-cancer-2026",
+  "week": "2026-11-29",
+  "date": "2026-11-23",
+  "title": "FDA approves the first new hormone therapy for early-stage breast cancer in more than 20 years",
+  "summary": "On November 23, the FDA approved giredestrant (Wilserdly), a daily pill taken after surgery for the most common type of early breast cancer. In a trial of 4,170 adults it lowered the chance of the cancer coming back by 30% compared with standard hormone therapy.",
+  "numbers": [
+   "The FDA approved Wilserdly (giredestrant, from Genentech), a once-daily pill, on November 23, 2026, for adults with ER-positive, HER2-negative, stage I to III breast cancer at intermediate to high risk of coming back, taken after surgery. The FDA calls it the first new hormone therapy for early-stage breast cancer in more than 20 years (<a href=\"https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years\" target=\"_blank\" rel=\"noopener\">FDA, Nov 23, 2026</a>).",
+   "The phase 3 lidERA trial randomly assigned 4,170 adults to giredestrant or to standard hormone therapy (tamoxifen or an aromatase inhibitor) for up to 5 years (<a href=\"https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years\" target=\"_blank\" rel=\"noopener\">FDA, Nov 23, 2026</a>).",
+   "Invasive breast cancer coming back, or death, was 30% less likely with giredestrant: 140 patients had such an event, compared with 196 on standard therapy (<a href=\"https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years\" target=\"_blank\" rel=\"noopener\">FDA, Nov 23, 2026</a>).",
+   "At 3 years, 92.4% of patients on giredestrant were alive and free of invasive breast cancer, compared with 89.6% on standard therapy, about 28 more people per 1,000 (<a href=\"https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years\" target=\"_blank\" rel=\"noopener\">FDA, Nov 23, 2026</a>).",
+   "Overall survival is still being followed; the company agreed to submit those results later (<a href=\"https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years\" target=\"_blank\" rel=\"noopener\">FDA, Nov 23, 2026</a>).",
+   "A week earlier, on November 16, 2026, the FDA approved giredestrant with everolimus for advanced breast cancer with an ESR1 mutation; in the evERA trial, median time without the cancer growing was 10.0 months vs 5.5 months (<a href=\"https://www.ajmc.com/view/fda-approves-oral-giredestrant-regimen-for-esr1-mutated-breast-cancer\" target=\"_blank\" rel=\"noopener\">AJMC, Nov 18, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Relative risk vs absolute risk, and how a hormone therapy works",
+   "html": "Most breast cancers are <b>ER-positive</b>: their cells carry estrogen receptors and use estrogen as a \"grow\" signal. Older hormone therapies block the receptor (tamoxifen) or cut how much estrogen the body makes (aromatase inhibitors). Giredestrant is a newer kind, a <b>selective estrogen receptor degrader</b>, which binds the receptor and marks it to be broken down, so the cancer cell loses the signal. When you read a trial, ask for two numbers. The <b>relative</b> change compares the groups to each other (\"30% lower risk\"). The <b>absolute</b> change is the difference in actual rates (\"2.8 percentage points\"). The <b>number needed to treat</b> is 1 &divide; the absolute change: how many people take the drug for one extra person to benefit."
+  },
+  "hook": {
+   "prompt": "Use the trial's numbers. Part (d) assumes the 4,170 patients were split equally, 2,085 per group (the FDA release did not say).",
+   "parts": [
+    {
+     "label": "(a) At 3 years, how many percentage points higher was the share alive and cancer-free on giredestrant (92.4%) than on standard therapy (89.6%)?",
+     "answer": 2.8,
+     "tol": 0.05,
+     "unit": "percentage points"
+    },
+    {
+     "label": "(b) That gain, written per 1,000 patients: how many more people alive and free of invasive cancer?",
+     "answer": 28,
+     "tol": 0.5,
+     "unit": "people"
+    },
+    {
+     "label": "(c) Number needed to treat: about how many patients must take giredestrant instead of standard therapy for one more to be alive and cancer-free at 3 years? Give 1 &divide; (the gain as a decimal), to one decimal place.",
+     "answer": 35.7,
+     "tol": 0.3,
+     "unit": "patients"
+    },
+    {
+     "label": "(d) Compare event counts: by what percent were events lower in the giredestrant group (140) than the standard group (196)?",
+     "answer": 28.6,
+     "tol": 0.2,
+     "unit": "%"
+    }
+   ],
+   "worked": "(a) 92.4 &minus; 89.6 = <b>2.8 percentage points</b>. (b) 2.8% of 1,000 = <b>28 people</b>, matching the FDA's figure. (c) 1 &divide; 0.028 = <b>35.7</b>, so about 36 patients treated for one extra person to be alive and cancer-free at 3 years. (d) (196 &minus; 140) &divide; 196 = 56 &divide; 196 = <b>28.6%</b> fewer events. That is close to the reported 30%, which comes from a hazard ratio that also counts how early events happened. The same result sounds very different as \"30% lower risk\" (relative) and \"2.8 points\" or \"1 in 36\" (absolute). Honest reporting gives both."
+  },
+  "hides": "A 30% lower risk sounds large, but the absolute gain at 3 years is 2.8 percentage points, because most patients on standard therapy also did well. The 30% comes from a hazard ratio, which accounts for when events happen, so it is not exactly the same as comparing event counts (that gives about 28.6% if the groups were equal in size; the FDA release did not give the group sizes). Overall survival results are not in yet. Common side effects include muscle and joint pain, hot flashes, tiredness and a slower heart rate, and the drug may harm a developing baby.",
+  "evidence": "Strong: a federal approval based on a large randomized phase 3 trial, read on the FDA's own release. The full trial paper was not read, and the size of each trial group was not stated, so part (d) assumes equal groups.",
+  "investigate": "Look up breast cancer survival by stage in the National Cancer Institute's SEER Cancer Stat Facts (seer.cancer.gov). How does the 3-year number in this trial compare with 5-year survival for early-stage disease?",
+  "related": [
+   {
+    "href": "index.html#checkclaim",
+    "label": "Check the claim: how good is the evidence?"
+   }
+  ]
+ }
+];
