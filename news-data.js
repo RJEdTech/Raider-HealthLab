@@ -8,6 +8,61 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "who-measles-deaths-historic-low-2026",
+  "week": "2026-12-06",
+  "date": "2026-11-27",
+  "title": "WHO: measles deaths have fallen 91% since 2000, to a historic low, but vaccine gaps are growing",
+  "summary": "The World Health Organization's yearly measles report says about 72,000 people died of measles in 2025, the lowest on record, and that vaccines have saved more than 60 million lives since 2000. The same report warns that coverage has stalled and outbreaks are returning in places that had stopped them.",
+  "numbers": [
+   "An estimated 72,000 people died from measles worldwide in 2025, a 91% reduction since 2000 (<a href=\"https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress\" target=\"_blank\" rel=\"noopener\">WHO news release, Nov 27, 2026, via PAHO</a>).",
+   "Deaths fell from about 770,000 in 2000 to 72,000 in 2025 (<a href=\"https://healthpolicy-watch.news/measles-vaccine-coverage-is-fragile-even-as-global-deaths-hit-historic-low/\" target=\"_blank\" rel=\"noopener\">Health Policy Watch, reporting the WHO report, Nov 27, 2026</a>).",
+   "Measles vaccination has saved more than 60 million lives since 2000 (<a href=\"https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress\" target=\"_blank\" rel=\"noopener\">WHO news release, Nov 27, 2026, via PAHO</a>).",
+   "Nearly 10 million people were infected in 2025, among the lowest levels reported (<a href=\"https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress\" target=\"_blank\" rel=\"noopener\">WHO news release, Nov 27, 2026, via PAHO</a>); estimated cases were 38 million in 2000, a 74% reduction (<a href=\"https://healthpolicy-watch.news/measles-vaccine-coverage-is-fragile-even-as-global-deaths-hit-historic-low/\" target=\"_blank\" rel=\"noopener\">Health Policy Watch, reporting the WHO report, Nov 27, 2026</a>).",
+   "In 2025, 84% of children worldwide got a first dose and 77% a second dose, largely unchanged from 2024 (<a href=\"https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress\" target=\"_blank\" rel=\"noopener\">WHO news release, Nov 27, 2026, via PAHO</a>).",
+   "Low-income countries: 69% first dose and 57% second dose. High-income countries: 93% and 91%. More than 29 million children were unvaccinated or under-immunized in 2025 (<a href=\"https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress\" target=\"_blank\" rel=\"noopener\">WHO news release, Nov 27, 2026, via PAHO</a>).",
+   "59 countries had large or disruptive outbreaks in 2025, and 11 outbreaks were in countries previously declared measles-free; 95 countries had achieved or kept elimination by the end of 2025 (<a href=\"https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress\" target=\"_blank\" rel=\"noopener\">WHO news release, Nov 27, 2026, via PAHO</a>).",
+   "In the Americas, cases rose 8-fold since 2000, to 73,000 infections in 2025 (<a href=\"https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress\" target=\"_blank\" rel=\"noopener\">WHO news release, Nov 27, 2026, via PAHO</a>); the US, Bolivia and Mexico lost their measles elimination status (<a href=\"https://healthpolicy-watch.news/measles-vaccine-coverage-is-fragile-even-as-global-deaths-hit-historic-low/\" target=\"_blank\" rel=\"noopener\">Health Policy Watch, reporting the WHO report, Nov 27, 2026</a>).",
+   "Two doses of measles vaccine are 97% effective at preventing the disease, according to WHO officials (<a href=\"https://healthpolicy-watch.news/measles-vaccine-coverage-is-fragile-even-as-global-deaths-hit-historic-low/\" target=\"_blank\" rel=\"noopener\">Health Policy Watch, reporting the WHO report, Nov 27, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Herd immunity: why 84% is not enough for measles",
+   "html": "Measles spreads through the air and is one of the most contagious diseases known. Epidemiologists describe contagiousness with <b>R<sub>0</sub></b>, the number of people one case would infect in a group where nobody is immune. An outbreak shrinks when each case infects <b>fewer than one</b> new person, which happens once the immune share of the group passes the <b>herd immunity threshold</b>, 1 &minus; 1/R<sub>0</sub>. The bigger R<sub>0</sub> is, the closer that threshold gets to 100%. Real immunity also depends on two numbers multiplied together: the share of people vaccinated and how well the vaccine works. Averages can hide pockets: a country at 90% overall can still have schools or neighborhoods far below the threshold, and that is where outbreaks start."
+  },
+  "hook": {
+   "prompt": "Use the WHO figures above. Parts (b) and (c) use a teaching assumption: R<sub>0</sub> = 15 for measles.",
+   "parts": [
+    {
+     "label": "(a) Deaths fell from 770,000 (2000) to 72,000 (2025). What is the percent drop? Round to one decimal.",
+     "answer": 90.6,
+     "tol": 0.2,
+     "unit": "%"
+    },
+    {
+     "label": "(b) With R<sub>0</sub> = 15, what share of people must be immune for herd immunity (1 &minus; 1/R<sub>0</sub>)? Round to one decimal.",
+     "answer": 93.3,
+     "tol": 0.2,
+     "unit": "%"
+    },
+    {
+     "label": "(c) If 77% of children get two doses that are 97% effective (ignore one-dose children), what percent are protected? Round to one decimal.",
+     "answer": 74.7,
+     "tol": 0.2,
+     "unit": "%"
+    }
+   ],
+   "worked": "(a) (770,000 &minus; 72,000) &divide; 770,000 = 698,000 &divide; 770,000 = <b>90.6%</b>, which WHO rounds to 91%. (b) 1 &minus; 1/15 = 1 &minus; 0.0667 = <b>93.3%</b>. (c) 0.77 &times; 0.97 = 0.747, so <b>74.7%</b>. That is about 19 points short of the threshold in (b). One-dose children add some protection, but the gap shows why WHO calls coverage the weak link even while deaths fall."
+  },
+  "hides": "Deaths and case counts are <b>model estimates</b>; many countries cannot count every case. The global fall in deaths reflects better nutrition, care and vitamin A as well as vaccines. Averages hide inequality: coverage is 93% in high-income countries but 69% in low-income ones. The R<sub>0</sub> of 15 is a teaching assumption, not a number from the report. A record low in deaths can sit beside a rise in cases in some regions, as in the Americas.",
+  "evidence": "Strong: WHO's annual global measles estimates, read through WHO's release as reposted by PAHO and a health-policy news site that covered the press conference. The full report was not opened. The news site's outbreak breakdown was worded differently from WHO's, so WHO's wording is used.",
+  "investigate": "Open the <a href=\"https://immunizationdata.who.int/\" target=\"_blank\" rel=\"noopener\">WHO immunization data portal</a> and look up measles first- and second-dose coverage for any two countries since 2000. Which one is above 93%? Has either slipped?",
+  "related": [
+   {
+    "href": "index.html#herd",
+    "label": "Herd immunity"
+   }
+  ]
+ },
+ {
   "id": "fda-giredestrant-early-breast-cancer-2026",
   "week": "2026-11-29",
   "date": "2026-11-23",
