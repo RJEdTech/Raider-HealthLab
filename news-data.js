@@ -8,6 +8,59 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "who-wash-lives-saved-2026",
+  "week": "2026-12-13",
+  "date": "2026-12-09",
+  "title": "WHO: safer water, toilets and handwashing have saved 3.8 million lives since 2000",
+  "summary": "A new WHO report estimates that better drinking water, sanitation and hygiene saved 3.8 million lives from 2000 to 2023 and nearly halved deaths linked to unsafe water. About 1.2 million people still died from these causes in 2023.",
+  "numbers": [
+   "Safer drinking water, sanitation and hygiene have saved an estimated 3.8 million lives since 2000, including 285,000 in 2023 alone (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>; <a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "Deaths linked to unsafe water, sanitation and hygiene nearly halved between 2000 and 2023; an estimated 1.2 million people still died from them in 2023 (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>).",
+   "Children under five account for one in three of these deaths, and about half of the deaths happen in fragile settings (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>).",
+   "Healthy years lost (DALYs) fell from 164.6 million in 2000 to 64.9 million in 2023 (<a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "Diarrhoea caused 69 percent of the 2023 toll; acute respiratory infections 29.4 percent (<a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "India's deaths fell from 894,054 in 2000 to 372,327 in 2023, and India accounts for 2.5 million of the lives saved (<a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "The WHO report, <i>Burden of disease from unsafe drinking-water, sanitation and hygiene: levels and trends 2000 to 2023</i>, covers 183 countries; coverage dates its release to Dec 8 to 9, 2026 (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Breaking the fecal-oral route",
+   "html": "Many diarrhoeal diseases spread by the <b>fecal-oral route</b>: germs from human waste reach someone's mouth through water, food or hands. Each barrier breaks a link in the chain. <b>Safe water</b> (piped, protected or treated) keeps germs out of drinking water. <b>Sanitation</b> (toilets that keep waste away from people) stops germs reaching water and soil. <b>Handwashing with soap</b> stops germs on hands. Young children are hit hardest because diarrhoea dehydrates a small body fast, which is why one in three of these deaths is a child under five. \"Lives saved\" is estimated by comparing real deaths with deaths if conditions had stayed at 2000 levels."
+  },
+  "hook": {
+   "prompt": "Use the WHO figures as reported by Kenya News Agency and Down To Earth.",
+   "parts": [
+    {
+     "label": "(a) Healthy years lost (DALYs) fell from 164.6 million to 64.9 million. Percent drop? One decimal.",
+     "answer": 60.6,
+     "tol": 0.2,
+     "unit": "%"
+    },
+    {
+     "label": "(b) Children under five were one in three of the 1.2 million deaths in 2023. About how many child deaths is that?",
+     "answer": 400000,
+     "tol": 2000,
+     "unit": "deaths"
+    },
+    {
+     "label": "(c) India's deaths fell from 894,054 to 372,327. Check the reported 58.4% drop. One decimal.",
+     "answer": 58.4,
+     "tol": 0.1,
+     "unit": "%"
+    }
+   ],
+   "worked": "(a) (164.6 &minus; 64.9) &divide; 164.6 = 99.7 &divide; 164.6 = <b>60.6%</b> (reported as 61%). (b) 1,200,000 &divide; 3 = <b>400,000</b> children under five. (c) (894,054 &minus; 372,327) &divide; 894,054 = 521,727 &divide; 894,054 = <b>58.4%</b>, which matches. Big drops, but 400,000 young children a year is still a huge number."
+  },
+  "hides": "\"Lives saved\" is a <b>modelled estimate</b>: it compares what happened with what would have happened if water and sanitation had stayed at 2000 levels. It cannot be counted directly. The estimate also leaves things out: diseases spread by mosquitoes breeding in stored water, infections in clinics without clean water, and chemical contamination such as arsenic, lead or PFAS are not included. WHO also says progress has slowed since 2015.",
+  "evidence": "Strong source (an official WHO global estimate), but read through two news reports; the WHO report and its release page were not opened, and the exact release date (Dec 8 or 9) could not be confirmed.",
+  "investigate": "Explore the <a href=\"https://washdata.org\" target=\"_blank\" rel=\"noopener\">WHO/UNICEF JMP data (washdata.org)</a>. Pick a country and find the share of people with safely managed drinking water in 2000 and in the latest year.",
+  "related": [
+   {
+    "href": "index.html#checkclaim",
+    "label": "Check the claim: how good is the evidence?"
+   }
+  ]
+ },
+ {
   "id": "who-measles-deaths-historic-low-2026",
   "week": "2026-12-06",
   "date": "2026-11-27",
