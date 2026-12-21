@@ -8,6 +8,115 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "risto-cel-sickle-cell-beacon-2026",
+  "week": "2026-12-20",
+  "date": "2026-12-12",
+  "title": "Base-edited stem cells: no severe sickle cell pain crises reported after treatment in 49 young patients",
+  "summary": "At the American Society of Hematology meeting, researchers reported that risto-cel, an experimental therapy that edits one letter of DNA in a patient's own blood stem cells, switched fetal hemoglobin back on. No severe pain crises were reported after the edited cells took hold, though follow-up is short and one patient died from the chemotherapy used before treatment.",
+  "numbers": [
+   "49 patients at 18 US centers in the phase 1/2 BEACON trial: 10 adolescents (ages 12 to 17) and 39 young adults (18 to 35); open-label, single group, no comparison group (<a href=\"https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon\" target=\"_blank\" rel=\"noopener\">HCPLive, Dec 12, 2026</a>; <a href=\"https://www.news-medical.net/news/20261212/Experimental-gene-therapy-prevents-severe-pain-episodes-in-sickle-cell-disease.aspx\" target=\"_blank\" rel=\"noopener\">ASH release via News-Medical, Dec 12, 2026</a>).",
+   "To enroll, each patient had at least 4 severe pain crises (vaso-occlusive crises) in the 2 years before (<a href=\"https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon\" target=\"_blank\" rel=\"noopener\">HCPLive, Dec 12, 2026</a>).",
+   "No severe pain crises were reported after the new cells took hold, as of the data cutoff; follow-up was up to 25.5 months, with medians of 8.8 months for adolescents and 15.7 months for adults (<a href=\"https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon\" target=\"_blank\" rel=\"noopener\">HCPLive, Dec 12, 2026</a>; <a href=\"https://www.news-medical.net/news/20261212/Experimental-gene-therapy-prevents-severe-pain-episodes-in-sickle-cell-disease.aspx\" target=\"_blank\" rel=\"noopener\">ASH release via News-Medical, Dec 12, 2026</a>).",
+   "Fetal hemoglobin made up an average of 63.5% of the patients' hemoglobin (HbF out of HbF plus HbS) at month 6, and 99.2% of red cells carried it (<a href=\"https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon\" target=\"_blank\" rel=\"noopener\">HCPLive, Dec 12, 2026</a>, citing the ASH abstract).",
+   "One patient died of complications from busulfan, the chemotherapy used to clear room in the bone marrow before the edited cells are given (<a href=\"https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon\" target=\"_blank\" rel=\"noopener\">HCPLive, Dec 12, 2026</a>; <a href=\"https://www.news-medical.net/news/20261212/Experimental-gene-therapy-prevents-severe-pain-episodes-in-sickle-cell-disease.aspx\" target=\"_blank\" rel=\"noopener\">ASH release via News-Medical, Dec 12, 2026</a>).",
+   "An earlier analysis of 31 patients was published in the <i>New England Journal of Medicine</i> in April 2026; the 49-patient results are a conference presentation, not yet a journal paper (<a href=\"https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon\" target=\"_blank\" rel=\"noopener\">HCPLive, Dec 12, 2026</a>).",
+   "Beam funded the study and planned to ask the FDA for approval by the end of 2026 (company plan, <a href=\"https://medcitynews.com/2026/12/beam-therapeutics-sickle-cell-disease-risto-cel-base-editing-stem-cell-scd-ash/\" target=\"_blank\" rel=\"noopener\">MedCity News, Dec 13, 2026</a>). The therapy is not approved anywhere."
+  ],
+  "concept": {
+   "title": "Switching a baby's hemoglobin back on",
+   "html": "Hemoglobin carries oxygen in red blood cells. In sickle cell disease, a one-letter change in the adult hemoglobin gene makes <b>HbS</b>, which sticks together into stiff rods when it gives up oxygen. Cells bend into sickles, block small blood vessels and cause sudden, severe pain (a <b>vaso-occlusive crisis</b>). Before birth, everyone makes <b>fetal hemoglobin (HbF)</b>, which does not form rods, and the body switches it off after birth. This therapy edits a patient's own blood stem cells so the off switch no longer works. The more of a cell's hemoglobin is HbF, the less HbS there is to form rods."
+  },
+  "hook": {
+   "prompt": "Use the trial figures from the coverage.",
+   "parts": [
+    {
+     "label": "(a) What percent of the 49 patients were young adults?",
+     "answer": 79.6,
+     "tol": 0.2,
+     "unit": "%"
+    },
+    {
+     "label": "(b) Each patient had at least 4 severe pain crises in the 2 years before enrolling. At least how many crises did the 49 patients have in total in those 2 years?",
+     "answer": 196,
+     "tol": 0,
+     "unit": "crises"
+    },
+    {
+     "label": "(c) If HbF is 63.5% of HbF plus HbS, what percent is HbS?",
+     "answer": 36.5,
+     "tol": 0.1,
+     "unit": "%"
+    }
+   ],
+   "worked": "(a) 39 &divide; 49 = 0.796, so <b>79.6%</b>. (b) 49 &times; 4 = <b>196</b> crises at minimum (most had more). (c) 100 &minus; 63.5 = <b>36.5%</b> HbS. That is lower than in many people with sickle cell <i>trait</i>, who carry one normal gene and rarely have crises, which is why researchers compare the result to trait."
+  },
+  "hides": "\"No severe crises\" is reported for the group as of a data cutoff, with median follow-up under 16 months; sickle cell is lifelong, so durability is not known. There is no comparison group. Patients who had already had a stroke were excluded. The treatment needs strong chemotherapy, which can cause infections and infertility and, in this trial, one death. Cost and access, especially in sub-Saharan Africa and India where most patients live, are open questions.",
+  "evidence": "Early to moderate: interim results from a company-funded, single-group phase 1/2 trial, presented at the American Society of Hematology meeting (Dec 12, 2026) and read through medical news and the ASH release; the abstract and an earlier NEJM paper (31 patients) were not opened. Sources differ on the data cutoff (May 20 vs Aug 4, 2026) and the median follow-up.",
+  "investigate": "Search <a href=\"https://clinicaltrials.gov/study/NCT05456880\" target=\"_blank\" rel=\"noopener\">ClinicalTrials.gov for NCT05456880</a>. What is the primary outcome, how long are patients followed, and is there a comparison group?",
+  "related": [
+   {
+    "href": "index.html#checkclaim",
+    "label": "Check the claim: how good is the evidence?"
+   }
+  ]
+ },
+ {
+  "id": "who-year-end-big-catch-up-2026",
+  "week": "2026-12-20",
+  "date": "2026-12-16",
+  "title": "WHO year-end: 21 million children caught up on missed vaccines, and the malaria vaccine prevented about 1 in 8 child deaths",
+  "summary": "At his year-end briefing, WHO's Director-General reported that a three-year catch-up campaign reached an estimated 21 million children who had missed vaccines, and that the first malaria vaccine prevented an estimated one in eight deaths among eligible children in three African countries. He also reported attacks on health care and an Ebola outbreak.",
+  "numbers": [
+   "WHO's Big Catch-Up campaign delivered nearly 160 million vaccine doses to an estimated 21 million children in 36 countries, from 2023 to March 2026 (WHO Director-General's year-end briefing, Dec 16, 2026, <a href=\"https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises\" target=\"_blank\" rel=\"noopener\">Xinhua via The Star, Dec 17, 2026</a>).",
+   "The RTS,S malaria vaccine prevented an estimated one in eight deaths among eligible children in Ghana, Kenya and Malawi over four years (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises\" target=\"_blank\" rel=\"noopener\">Xinhua via The Star, Dec 17, 2026</a>).",
+   "190,000 people in nine African countries have begun receiving lenacapavir, a twice-yearly HIV prevention injection (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises\" target=\"_blank\" rel=\"noopener\">Xinhua via The Star, Dec 17, 2026</a>).",
+   "Global life expectancy reached 73.3 years in 2023 and has almost fully recovered to its pre-pandemic level (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises\" target=\"_blank\" rel=\"noopener\">Xinhua via The Star, Dec 17, 2026</a>).",
+   "Eight more countries eliminated trachoma, and Chile became the first country in the Americas verified as having eliminated leprosy (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises\" target=\"_blank\" rel=\"noopener\">Xinhua via The Star, Dec 17, 2026</a>; <a href=\"https://www.paho.org/en/news/4-3-2026-chile-becomes-first-country-americas-be-verified-who-elimination-leprosy\" target=\"_blank\" rel=\"noopener\">PAHO, Mar 4, 2026</a>).",
+   "The same briefing reported 1,630 verified attacks on health care in 22 countries and territories so far in 2026 (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises\" target=\"_blank\" rel=\"noopener\">Xinhua via The Star, Dec 17, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Closing immunity gaps one child at a time",
+   "html": "When routine shots are missed (as millions were during the pandemic), children build up in a community with <b>no protection</b>. Diseases like measles find those pockets even when the national average looks high. A <b>catch-up campaign</b> goes back for the children who were missed. The malaria vaccine works differently: malaria is spread by mosquitoes, not person to person, so the vaccine mostly protects the child who gets it, cutting severe illness and death in the youngest children, who are most at risk."
+  },
+  "hook": {
+   "prompt": "Use the WHO figures from the briefing.",
+   "parts": [
+    {
+     "label": "(a) About how many doses per child is 160 million doses for 21 million children? Two decimals.",
+     "answer": 7.62,
+     "tol": 0.01,
+     "unit": "doses"
+    },
+    {
+     "label": "(b) \"One in eight deaths prevented\" is what percent?",
+     "answer": 12.5,
+     "tol": 0.05,
+     "unit": "%"
+    },
+    {
+     "label": "(c) On average, about how many people per country have begun lenacapavir (190,000 people in 9 countries)? Nearest whole number.",
+     "answer": 21111,
+     "tol": 2,
+     "unit": "people"
+    }
+   ],
+   "worked": "(a) 160 &divide; 21 = <b>7.62</b> doses per child. (b) 1 &divide; 8 = <b>12.5%</b> fewer deaths than expected. (c) 190,000 &divide; 9 = <b>21,111</b>, but an average hides that some countries started far more people than others."
+  },
+  "hides": "\"Prevented one in eight deaths\" is a modeled estimate comparing areas and times with and without the vaccine, not a count of named children. Catch-up doses show children were reached, not that every child finished every series. The briefing mixes years (life expectancy is for 2023). WHO's April 24, 2026 release was headlined \"over 100 million childhood vaccinations\" for the same campaign; the larger year-end figure may reflect final counts or counting doses, and the two were not reconciled here.",
+  "evidence": "Moderate to strong: official WHO estimates, but read through one wire-service report (Xinhua) of the Director-General's briefing; WHO's own transcript and the RTS,S evaluation were not opened. Treat each figure as WHO's estimate.",
+  "investigate": "Open the <a href=\"https://www.who.int/news/item/24-04-2026-largest-catch-up-initiative-delivers-over-100-million-childhood-vaccinations\" target=\"_blank\" rel=\"noopener\">WHO Big Catch-Up release (Apr 24, 2026)</a>. Which vaccines were included, and which countries reached the most children?",
+  "related": [
+   {
+    "href": "index.html#herd",
+    "label": "Herd immunity"
+   },
+   {
+    "href": "index.html#checkclaim",
+    "label": "Check the claim: how good is the evidence?"
+   }
+  ]
+ },
+ {
   "id": "who-wash-lives-saved-2026",
   "week": "2026-12-13",
   "date": "2026-12-09",
