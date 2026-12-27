@@ -8,6 +8,59 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "us-life-expectancy-record-2025",
+  "week": "2026-12-27",
+  "date": "2026-12-17",
+  "title": "US life expectancy reaches a record 79.3 years, as overdose deaths drop about 13%",
+  "summary": "The CDC's final 2025 numbers show Americans' life expectancy at an all-time high. Death rates fell for nearly every age group, and drug overdose deaths fell by about 10,000.",
+  "numbers": [
+   "Life expectancy at birth in the US was 79.3 years in 2025, up 0.3 year from 79.0 in 2024, a record: 81.8 for females and 76.8 for males (<a href=\"https://www.cdc.gov/nchs/products/databriefs/db581.htm\" target=\"_blank\" rel=\"noopener\">CDC NCHS Data Brief 581, Dec 17, 2026</a>).",
+   "The age-adjusted death rate fell 4.5%, from 722.1 to 689.7 deaths per 100,000 people (<a href=\"https://www.cdc.gov/nchs/products/databriefs/db581.htm\" target=\"_blank\" rel=\"noopener\">CDC NCHS Data Brief 581, Dec 17, 2026</a>).",
+   "Total deaths still rose slightly: 3,096,843 in 2025, 24,177 more than the 3,072,666 in 2024 (<a href=\"https://www.cdc.gov/nchs/products/databriefs/db581.htm\" target=\"_blank\" rel=\"noopener\">CDC NCHS Data Brief 581, Dec 17, 2026</a>).",
+   "Death rates fell for every age group 1 year and older except ages 5 to 14 (no significant change). The unintentional injury death rate fell 8.4% (53.3 to 48.8); influenza and pneumonia rose 10.7% (11.2 to 12.4) and returned to the top 10 causes (<a href=\"https://www.cdc.gov/nchs/products/databriefs/db581.htm\" target=\"_blank\" rel=\"noopener\">CDC NCHS Data Brief 581, Dec 17, 2026</a>).",
+   "Infant mortality fell 2.6%, from 552.5 to 538.0 infant deaths per 100,000 live births; 19,431 infants died, 619 fewer than in 2024 (<a href=\"https://www.cdc.gov/nchs/products/databriefs/db581.htm\" target=\"_blank\" rel=\"noopener\">CDC NCHS Data Brief 581, Dec 17, 2026</a>).",
+   "Drug overdose deaths fell from 79,384 (2024) to 69,391 (2025); the age-adjusted rate fell from 23.1 to 20.1 per 100,000. Deaths involving synthetic opioids such as fentanyl fell from 47,735 to 37,713 (<a href=\"https://www.psychiatrictimes.com/view/us-drug-overdose-death-rate-fell-13-in-2025-according-to-cdc-data\" target=\"_blank\" rel=\"noopener\">Psychiatric Times, reporting CDC NCHS Data Brief 580, Dec 21, 2026</a>).",
+   "Not every group improved: the death rate for American Indian and Alaska Native females rose 4.5% (<a href=\"https://www.cdc.gov/nchs/products/databriefs/db581.htm\" target=\"_blank\" rel=\"noopener\">CDC NCHS Data Brief 581, Dec 17, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Why saving young lives moves life expectancy the most",
+   "html": "Life expectancy at birth is built from a <b>life table</b>: take this year's death rate at every age and follow an imaginary group of babies through them. Every death prevented adds the years that person would have gone on to live. That is why fewer deaths from <b>overdoses and injuries</b>, which mostly strike people in their 20s to 40s, lift life expectancy more per life saved than the same number of deaths prevented at age 90. It is also why health officials pay close attention to <b>infant mortality</b>: a death in the first year removes almost a whole lifetime from the average."
+  },
+  "hook": {
+   "prompt": "Use the CDC numbers above.",
+   "parts": [
+    {
+     "label": "(a) Infant mortality was 538.0 per 100,000 live births. What is that per 1,000 live births? Two decimals.",
+     "answer": 5.38,
+     "tol": 0.01,
+     "unit": "per 1,000"
+    },
+    {
+     "label": "(b) How many fewer overdose deaths were there in 2025 than in 2024?",
+     "answer": 9993,
+     "tol": 1,
+     "unit": "deaths"
+    },
+    {
+     "label": "(c) By what percent did the synthetic-opioid overdose death rate fall (14.3 to 11.3 per 100,000)? One decimal.",
+     "answer": 21.0,
+     "tol": 0.1,
+     "unit": "%"
+    }
+   ],
+   "worked": "(a) 538.0 &divide; 100 = <b>5.38 per 1,000</b>: about 1 baby in 186. (b) 79,384 &minus; 69,391 = <b>9,993</b> fewer deaths. (c) (14.3 &minus; 11.3) &divide; 14.3 = 0.2098 = <b>21.0%</b>. Most of the overdose drop came from fewer deaths involving fentanyl-type drugs."
+  },
+  "hides": "Life expectancy here is a <b>period</b> measure: it applies 2025's death rates to an imaginary baby for its whole life. It is not a prediction for anyone born in 2025. The national average hides big gaps by group and place (one group's death rate rose). Total deaths went <i>up</i> even as the rate fell, because the population is larger and older. Overdose deaths are still about 69,000 a year, and categories overlap because one death can involve several drugs.",
+  "evidence": "Strong: final death-certificate data from the CDC's National Center for Health Statistics. The mortality data brief was read directly on the CDC site. The overdose figures come from NCHS Data Brief 580 as reported by a medical news site; that CDC page itself would not open in this run.",
+  "investigate": "Open the CDC's <a href=\"https://www.cdc.gov/nchs/products/databriefs/db581.htm\" target=\"_blank\" rel=\"noopener\">Mortality in the United States, 2025</a> brief. Find one age group whose death rate barely changed and one that fell a lot. Which causes of death could explain the difference?",
+  "related": [
+   {
+    "href": "index.html#checkclaim",
+    "label": "Check the claim: how good is the evidence?"
+   }
+  ]
+ },
+ {
   "id": "risto-cel-sickle-cell-beacon-2026",
   "week": "2026-12-20",
   "date": "2026-12-12",
